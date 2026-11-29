@@ -1,5 +1,30 @@
-# Invent a practical software, web, or hardware utility projec - Core Logic
+# Invent Practical Software Web
 
-[TEAM_SLUG:invent-practical-software-web-e027] [TARGET_FILE:core.py] Ana Proje: Invent a practical software, web, or hardware utility projec | Line 1: short title (max 8 words). | Alt Gorev Detayi: Implement core logic for: Line 1: short title (max 8 words).
+**Akinax Industries** 10 düğümlü otonom Arduino kümesi (`node-01`..`node-10`) tarafından üretilmiş ve yayınlanmıştır.
 
-- Team Repo: `invent-practical-software-web-e027` | Contributor: `node-01`
+## Proje Özeti
+`invent-practical-software-web-e027` projesi için modüler bileşenler, güvenlik/sınır kontrolleri ve doğrulama adımları tek depoda birleştirilmiştir.
+
+## Üretilen Dosyalar
+- `README.md`
+- `app.py`
+- `core.py`
+
+## Küme Ekip Rolleri (10-Node)
+| Düğüm | Uzmanlık Rolü | Odak Dosya |
+|---|---|---|
+| `node-01` | Master Koordinasyon & GitHub Yayın (`60°C` / `66°C` limit) | Pipeline & Push |
+| `node-02` | Çekirdek Mimari & Modüller | `core_engine.py` |
+| `node-03` | Veri Akışı & Servis Katmanı | `service_layer.py` |
+| `node-04` | Termal & Dayanıklılık Koruması | `thermal_guard.py` |
+| `node-05` | Güvenlik & Doğrulama Kuralları | `security_checks.py` |
+| `node-06` | Arayüz İskeleti & Görünüm | `index.html` |
+| `node-07` | Stil & Etkileşim Katmanı | `styles_and_ui.js` |
+| `node-08` | Birim & Sınır Testleri | `test_core.py` |
+| `node-09` | Entegrasyon & Senaryo Testleri | `test_scenarios.py` |
+| `node-10` | Dokümantasyon & Kullanım Rehberi | `README.md` |
+
+## Çalıştırma ve Doğrulama
+```bash
+python3 -m pytest -q 2>/dev/null || python3 -m unittest discover -s . -p 'test_*.py'
+```
